@@ -1,5 +1,5 @@
 .guide-hero{padding:calc(var(--header-h) + 56px) 0 56px;background:radial-gradient(ellipse 80% 70% at 90% 0%,rgba(212,160,23,.12),transparent 60%),var(--ink);color:var(--wh)}
-.guide-hero-inner{max-width:860px}
+.guide-hero-inner{max-width:860px;margin:0 auto}
 .breadcrumb{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;margin-bottom:1.25rem;font-size:.875rem;color:rgba(255,255,255,.55)}
 .breadcrumb a{color:rgba(255,255,255,.75);text-decoration:none}
 .breadcrumb a:hover{color:var(--gold)}

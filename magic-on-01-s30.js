@@ -1,5 +1,5 @@
 (function () {
-    const root = document.getElementById("sorter3d");
+    const root = document.getElementById("magic-on-01-s30");
     if (!root) return;
     if (!window.THREE) {
         root.classList.add("is-fallback");
@@ -17,7 +17,7 @@
         FEEDH = 0.8,
         FSP = 0.48,
         BSPD = 0.5;
-    const wrap = document.getElementById("sr3d-stage");
+    const wrap = document.getElementById("magic-on-01-s30-stage");
     let renderer;
     try {
         renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
@@ -402,12 +402,12 @@
         cam.lookAt(tg);
         renderer.render(scene, cam);
     }
-    const playBtn = document.getElementById("sr3d-play");
+    const playBtn = document.getElementById("magic-on-01-s30-play");
     function syncPlay() {
         const label = playBtn.querySelector("span"),
             key = paused ? "resume" : "pause";
-        label.dataset.i18n = "sorter.sim." + key;
-        label.textContent = I18N.t("sorter.sim." + key);
+        label.dataset.i18n = "sorter.showcase." + key;
+        label.textContent = I18N.t("sorter.showcase." + key);
         playBtn.querySelector("i").className = "fas " + (paused ? "fa-play" : "fa-pause");
     }
     playBtn.onclick = () => {

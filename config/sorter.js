@@ -2,6 +2,15 @@ window.PAGE_SPECS = {
     layout: 'grid',
     cards: [
         {
+            title: { tr: 'Magic Sorter (ON-01-S30)', en: 'Magic Sorter (ON-01-S30)' },
+            items: [
+                { label: { tr: 'Kapasite', en: 'Capacity' },        value: { tr: '30.000 parça/saat\'e kadar', en: 'Up to 30,000 pcs/hour' } },
+                { label: { tr: 'Doğruluk', en: 'Accuracy' },        value: { tr: '%99.9+',           en: '99.9%+' } },
+                { label: { tr: 'Şut yoğunluğu', en: 'Chute density' }, value: { tr: '15 m\'de yüzlerce şut', en: 'Hundreds of chutes in 15 m' } },
+                { label: { tr: 'Yük kapasitesi', en: 'Load capacity' }, value: { tr: '50 kg\'a kadar, her ebatta ürün', en: 'Up to 50 kg, any size' } },
+            ]
+        },
+        {
             title: { tr: 'Cross Belt Sorter', en: 'Cross Belt Sorter' },
             items: [
                 { label: { tr: 'Kapasite', en: 'Capacity' },        value: { tr: '9.000–16.000 parça/saat', en: '9,000–16,000 pcs/hour' } },

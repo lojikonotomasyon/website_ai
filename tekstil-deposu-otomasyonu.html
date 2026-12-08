@@ -124,8 +124,8 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
-    <link rel="stylesheet" href="style.css?v=996dae13">
-    <link rel="stylesheet" href="guide.css?v=2d06e282">
+    <link rel="stylesheet" href="style.css?v=efbfb4e5">
+    <link rel="stylesheet" href="guide.css?v=66d6cfab">
 </head>
 <body>
 
@@ -133,7 +133,7 @@
 <a class="skip-link" href="#home">İçeriğe geç</a>
 <header class="header">
     <nav class="nav-container" aria-label="Ana menü">
-        <a href="index.html" class="logo" aria-label="Lojikon Ana Sayfa">
+        <a href="/" class="logo" aria-label="Lojikon Ana Sayfa">
             <img src="favicon.svg" alt="" width="36" height="36" class="logo-mark">
             <span class="logo-text">
                 <span class="logo-name">Loji<span class="logo-k">k</span>On</span>
@@ -142,11 +142,45 @@
         </a>
 
         <ul class="nav-menu">
-            <li><a href="index.html" data-i18n="nav.home">Ana Sayfa</a></li>
-            <li><a href="index.html#about" data-i18n="nav.about">Hakkımızda</a></li>
-            <li><a href="index.html#solutions" data-i18n="nav.solutions">Çözümler</a></li>
-            <li><a href="index.html#projects" data-i18n="nav.projects">Projeler</a></li>
-            <li><a href="rehber.html" data-i18n="nav.guide">Rehber</a></li>
+            <li><a href="/" data-i18n="nav.home">Ana Sayfa</a></li>
+            <li><a href="/#about" data-i18n="nav.about">Hakkımızda</a></li>
+            <li class="nav-item has-dropdown">
+                <button class="nav-dropdown-toggle" type="button" aria-haspopup="true" aria-expanded="false">
+                    <span data-i18n="nav.solutions">Çözümler</span>
+                    <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                </button>
+                <div class="nav-dropdown">
+                    <a class="nav-dropdown-all" href="/#solutions">
+                        <span data-i18n="nav.allSolutions">Tüm Çözümler</span>
+                        <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                    </a>
+                    <ul class="nav-dropdown-list">
+                        <li class="nav-dropdown-item has-submenu">
+                            <div class="nav-dropdown-row">
+                                <a href="sorter"><i class="fas fa-sort" aria-hidden="true"></i><span data-i18n="solutions.sorter.title">Sorter Sistemleri</span></a>
+                                <button class="nav-submenu-toggle" type="button" aria-expanded="false" aria-label="Sorter tiplerini göster">
+                                    <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                                </button>
+                            </div>
+                            <ul class="nav-submenu">
+                                <li><a href="magic-sorter">Magic Sorter</a></li>
+                                <li><a href="cross-belt-sorter">Cross Belt Sorter</a></li>
+                                <li><a href="tilt-tray-sorter">Tilt Tray Sorter</a></li>
+                                <li><a href="narrow-belt-sorter">Narrow Belt Sorter</a></li>
+                                <li><a href="shoe-sorter">Shoe Sorter</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-dropdown-item"><a href="pallet-elevator"><i class="fas fa-arrow-up" aria-hidden="true"></i><span data-i18n="solutions.pallet.title">Palet ve Kasa Asansörü</span></a></li>
+                        <li class="nav-dropdown-item"><a href="shuttle"><i class="fas fa-arrows-up-down-left-right" aria-hidden="true"></i><span data-i18n="solutions.shuttle.title">Four-Way Shuttle</span></a></li>
+                        <li class="nav-dropdown-item"><a href="miniload"><i class="fas fa-warehouse" aria-hidden="true"></i><span data-i18n="solutions.miniload.title">Miniload Sistemleri</span></a></li>
+                        <li class="nav-dropdown-item"><a href="pick-to-light"><i class="fas fa-lightbulb" aria-hidden="true"></i><span data-i18n="solutions.picktolight.title">Pick to Light</span></a></li>
+                        <li class="nav-dropdown-item"><a href="wms-wcs"><i class="fas fa-diagram-project" aria-hidden="true"></i><span data-i18n="solutions.wms.title">WMS / WCS Yazılımı</span></a></li>
+                        <li class="nav-dropdown-item"><a href="conveyor"><i class="fas fa-right-left" aria-hidden="true"></i><span data-i18n="solutions.conveyor.title">Konveyör Sistemleri</span></a></li>
+                    </ul>
+                </div>
+            </li>
+            <li><a href="/#projects" data-i18n="nav.projects">Projeler</a></li>
+            <li><a href="rehber" data-i18n="nav.guide">Rehber</a></li>
             <li><a href="#contact" data-i18n="nav.contact">İletişim</a></li>
         </ul>
 
@@ -171,9 +205,9 @@
         <div class="container">
             <div class="guide-hero-inner">
                 <nav class="breadcrumb" aria-label="Breadcrumb">
-                    <a href="index.html" data-i18n="nav.home">Ana Sayfa</a>
+                    <a href="/" data-i18n="nav.home">Ana Sayfa</a>
                     <span aria-hidden="true">/</span>
-                    <a href="rehber.html" data-i18n="guide.hub">Rehber</a>
+                    <a href="rehber" data-i18n="guide.hub">Rehber</a>
                 </nav>
                 <h1>Tekstil ve Hazır Giyim Deposu Otomasyonu</h1>
                 <p class="guide-lead">Tekstil ve hazır giyim depoları; çok sayıda beden ve renk varyantı, sezonluk ürün değişimleri, mağaza sevkiyatı ile e-ticaret siparişlerinin aynı depodan hazırlanması ve yüksek iade oranlarıyla öne çıkar. Bu rehberde bu depoların ihtiyaçlarını ve uygun otomasyon çözümlerini anlatıyoruz.</p>
@@ -210,16 +244,16 @@
                 </ul>
 
                 <h2 id="magaza">Mağaza sevkiyatı</h2>
-                <p>Mağaza sevkiyatında depoya gelen ürünler mağaza bazında dağıtılır. Ürünler toplu olarak toplanır ve her mağazanın ihtiyacına göre ayrıştırılır. Mağaza sayısı arttıkça bu ayrıştırma işi elle yönetilemeyecek hacme ulaşır; çok sayıda çıkışa sahip bir <a href="sorter-nedir.html">sorter</a> ile her mağazaya bir veya birden fazla çıkış atanabilir.</p>
+                <p>Mağaza sevkiyatında depoya gelen ürünler mağaza bazında dağıtılır. Ürünler toplu olarak toplanır ve her mağazanın ihtiyacına göre ayrıştırılır. Mağaza sayısı arttıkça bu ayrıştırma işi elle yönetilemeyecek hacme ulaşır; çok sayıda çıkışa sahip bir <a href="sorter-nedir">sorter</a> ile her mağazaya bir veya birden fazla çıkış atanabilir.</p>
 
                 <h2 id="e-ticaret">E-ticaret siparişleri</h2>
-                <p>E-ticaret siparişleri genellikle bir veya birkaç üründen oluşur. Toplu toplama ile yürüme azaltılır; ürünler daha sonra <a href="put-wall-nedir.html">put wall</a> veya sorter ile siparişlere ayrılır. Hacim yüksekse poşetli ürünleri güvenle ayırabilen bir sorter, orta hacimde put wall öne çıkar.</p>
+                <p>E-ticaret siparişleri genellikle bir veya birkaç üründen oluşur. Toplu toplama ile yürüme azaltılır; ürünler daha sonra <a href="put-wall-nedir">put wall</a> veya sorter ile siparişlere ayrılır. Hacim yüksekse poşetli ürünleri güvenle ayırabilen bir sorter, orta hacimde put wall öne çıkar.</p>
 
                 <h2 id="sorter-secimi">Tekstilde hangi sorter?</h2>
-                <p>Poşetli, yumuşak ve şekli değişken ürünlerde ürünü kaydırmadan, bant üzerinde kontrollü bırakan <a href="cross-belt-sorter.html">cross belt sorter</a> öne çıkar. Ürün kutu veya koli içinde taşınıyorsa ve hacim yüksekse <a href="shoe-sorter.html">shoe sorter</a> da değerlendirilebilir. Lojikon'un kurduğu cross belt sorterlarda kapasite saatte 9.000–16.000 parçadır; argesini tamamladığımız sorter ise saatte 30.000 parçaya kadar çıkar.</p>
+                <p>Poşetli, yumuşak ve şekli değişken ürünlerde ürünü kaydırmadan, bant üzerinde kontrollü bırakan <a href="cross-belt-sorter">cross belt sorter</a> öne çıkar. Ürün kutu veya koli içinde taşınıyorsa ve hacim yüksekse <a href="shoe-sorter">shoe sorter</a> da değerlendirilebilir. Lojikon'un kurduğu cross belt sorterlarda kapasite saatte 9.000–16.000 parçadır; argesini tamamladığımız sorter ise saatte 30.000 parçaya kadar çıkar.</p>
 
                 <h2 id="depolama">Depolama</h2>
-                <p>Çok sayıda varyantın küçük miktarlarda tutulduğu depolarda kasalı depolama sistemleri alanı verimli kullanır. <a href="miniload-nedir.html">Miniload</a> veya <a href="four-way-shuttle-nedir.html">four-way shuttle</a> ile ürünler yüksek yoğunlukta depolanır ve toplama istasyonuna getirilir; ürünlerin yeri yazılımda tutulduğu için sezon değişimlerinde rafları elle yeniden düzenleme ihtiyacı azalır.</p>
+                <p>Çok sayıda varyantın küçük miktarlarda tutulduğu depolarda kasalı depolama sistemleri alanı verimli kullanır. <a href="miniload-nedir">Miniload</a> veya <a href="four-way-shuttle-nedir">four-way shuttle</a> ile ürünler yüksek yoğunlukta depolanır ve toplama istasyonuna getirilir; ürünlerin yeri yazılımda tutulduğu için sezon değişimlerinde rafları elle yeniden düzenleme ihtiyacı azalır.</p>
 
                 <h2 id="cozumler">Süreç bazında çözümler</h2>
                 <div class="guide-table-wrap">
@@ -239,13 +273,13 @@
                 </div>
 
                 <h2 id="baslangic">Nereden başlanmalı?</h2>
-                <p>Mağaza sayısı ve e-ticaret hacmi büyüyen bir hazır giyim deposunda ilk darboğaz genellikle ayrıştırmadır. Mevcut toplama düzeni korunarak kurulan bir sorter veya put wall, kapasiteyi kısa sürede artırabilir. Alan sorunu öne çıkıyorsa otomatik depolama sistemleri sonraki adım olarak planlanabilir. İade akışı için <a href="iade-sureci-tersine-lojistik.html">iade süreci</a> rehberine bakabilirsiniz.</p>
+                <p>Mağaza sayısı ve e-ticaret hacmi büyüyen bir hazır giyim deposunda ilk darboğaz genellikle ayrıştırmadır. Mevcut toplama düzeni korunarak kurulan bir sorter veya put wall, kapasiteyi kısa sürede artırabilir. Alan sorunu öne çıkıyorsa otomatik depolama sistemleri sonraki adım olarak planlanabilir. İade akışı için <a href="iade-sureci-tersine-lojistik">iade süreci</a> rehberine bakabilirsiniz.</p>
 
                 <aside class="guide-cta">
                     <p class="guide-cta-title">Lojikon Cross Belt Sorter</p>
                     <p>Poşetli tekstil ürünlerini nazik ve hassas biçimde ayıran, saatte 9.000–16.000 parça kapasiteli cross belt sorterımızı inceleyin.</p>
                     <div class="guide-cta-actions">
-                        <a href="cross-belt-sorter.html" class="btn btn-primary"><span data-i18n="btn.learnMore">Detaylı İncele</span> <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                        <a href="cross-belt-sorter" class="btn btn-primary"><span data-i18n="btn.learnMore">Detaylı İncele</span> <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
                         <a href="#contact" class="btn btn-secondary"><span data-i18n="btn.quote">Teklif Al</span></a>
                     </div>
                 </aside>
@@ -274,17 +308,17 @@
             <div class="guide-related">
                 <h2 data-i18n="guide.related">İlgili rehberler</h2>
                 <div class="guide-cards">
-                <a class="guide-card" href="put-wall-nedir.html">
+                <a class="guide-card" href="put-wall-nedir">
                     <h3>Put wall nedir?</h3>
                     <p>Toplu toplanan ürünlerin ışıklı gözlerle siparişlere ayrılması; sorterla karşılaştırma.</p>
                     <span><span data-i18n="guide.readMore">Rehberi oku</span> <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
                 </a>
-                <a class="guide-card" href="iade-sureci-tersine-lojistik.html">
+                <a class="guide-card" href="iade-sureci-tersine-lojistik">
                     <h3>Depoda iade süreci (tersine lojistik)</h3>
                     <p>İade kabulü, kontrol, sınıflandırma ve yeniden stoklama; iade akışında otomasyon.</p>
                     <span><span data-i18n="guide.readMore">Rehberi oku</span> <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
                 </a>
-                <a class="guide-card" href="e-ticaret-deposu-otomasyonu.html">
+                <a class="guide-card" href="e-ticaret-deposu-otomasyonu">
                     <h3>E-ticaret deposu otomasyonu</h3>
                     <p>Çok sayıda küçük sipariş, kampanya dönemleri ve iadeler için otomasyon çözümleri.</p>
                     <span><span data-i18n="guide.readMore">Rehberi oku</span> <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
@@ -305,7 +339,7 @@
 
         <div class="solutions-grid">
             <div class="solution-card">
-                <a href="sorter.html" class="solution-link">
+                <a href="sorter" class="solution-link">
                     <div class="solution-icon">
                         <i aria-hidden="true" class="fas fa-sort"></i>
                     </div>
@@ -321,7 +355,7 @@
             </div>
 
             <div class="solution-card">
-                <a href="pallet-elevator.html" class="solution-link">
+                <a href="pallet-elevator" class="solution-link">
                     <div class="solution-icon">
                         <i aria-hidden="true" class="fas fa-arrow-up"></i>
                     </div>
@@ -337,7 +371,7 @@
             </div>
 
             <div class="solution-card">
-                <a href="shuttle.html" class="solution-link">
+                <a href="shuttle" class="solution-link">
                     <div class="solution-icon">
                         <i aria-hidden="true" class="fas fa-arrows-up-down-left-right"></i>
                     </div>
@@ -353,7 +387,7 @@
             </div>
 
             <div class="solution-card">
-                <a href="miniload.html" class="solution-link">
+                <a href="miniload" class="solution-link">
                     <div class="solution-icon">
                         <i aria-hidden="true" class="fas fa-warehouse"></i>
                     </div>
@@ -369,7 +403,7 @@
             </div>
 
             <div class="solution-card">
-                <a href="pick-to-light.html" class="solution-link">
+                <a href="pick-to-light" class="solution-link">
                     <div class="solution-icon">
                         <i aria-hidden="true" class="fas fa-lightbulb"></i>
                     </div>
@@ -385,7 +419,7 @@
             </div>
 
             <div class="solution-card">
-                <a href="conveyor.html" class="solution-link">
+                <a href="conveyor" class="solution-link">
                     <div class="solution-icon">
                         <i aria-hidden="true" class="fas fa-right-left"></i>
                     </div>
@@ -401,7 +435,7 @@
             </div>
 
             <div class="solution-card is-wide">
-                <a href="wms-wcs.html" class="solution-link">
+                <a href="wms-wcs" class="solution-link">
                     <div class="solution-icon">
                         <i aria-hidden="true" class="fas fa-diagram-project"></i>
                     </div>
@@ -530,7 +564,7 @@
 
         <div class="footer-content">
             <div class="footer-section footer-brand">
-                <a href="index.html" class="logo" aria-label="Lojikon Ana Sayfa">
+                <a href="/" class="logo" aria-label="Lojikon Ana Sayfa">
                     <img src="favicon.svg" alt="" width="36" height="36" class="logo-mark" loading="lazy">
                     <span class="logo-name">Loji<span class="logo-k">k</span>On</span>
                 </a>
@@ -546,15 +580,15 @@
             <div class="footer-section">
                 <h3 data-i18n="footer.solutions">Çözümler</h3>
                 <ul>
-                    <li><a href="sorter.html" data-i18n="footer.sorter">Sorter Sistemleri</a></li>
-                    <li><a href="pallet-elevator.html" data-i18n="footer.palletElevator">Palet ve Kasa Asansörü</a></li>
-                    <li><a href="shuttle.html" data-i18n="footer.shuttle">Four-Way Shuttle</a></li>
-                    <li><a href="miniload.html" data-i18n="footer.miniload">Miniload Sistemleri</a></li>
-                    <li><a href="pick-to-light.html" data-i18n="footer.pickToLight">Pick to Light</a></li>
-                    <li><a href="conveyor.html" data-i18n="footer.conveyor">Konveyör Sistemleri</a></li>
-                    <li><a href="wms-wcs.html" data-i18n="footer.wms">WMS / WCS Yazılımı</a></li>
-                    <li><a href="rehber.html" data-i18n="footer.guide">Depo Otomasyonu Rehberi</a></li>
-                    <li><a href="referanslar.html" data-i18n="footer.refs">Referanslarımız</a></li>
+                    <li><a href="sorter" data-i18n="footer.sorter">Sorter Sistemleri</a></li>
+                    <li><a href="pallet-elevator" data-i18n="footer.palletElevator">Palet ve Kasa Asansörü</a></li>
+                    <li><a href="shuttle" data-i18n="footer.shuttle">Four-Way Shuttle</a></li>
+                    <li><a href="miniload" data-i18n="footer.miniload">Miniload Sistemleri</a></li>
+                    <li><a href="pick-to-light" data-i18n="footer.pickToLight">Pick to Light</a></li>
+                    <li><a href="conveyor" data-i18n="footer.conveyor">Konveyör Sistemleri</a></li>
+                    <li><a href="wms-wcs" data-i18n="footer.wms">WMS / WCS Yazılımı</a></li>
+                    <li><a href="rehber" data-i18n="footer.guide">Depo Otomasyonu Rehberi</a></li>
+                    <li><a href="referanslar" data-i18n="footer.refs">Referanslarımız</a></li>
                 </ul>
             </div>
 
@@ -575,8 +609,8 @@
 </footer>
     <!-- PARTIAL:footer:END -->
 
-    <script src="js/i18n.js?v=8f2ba6da"></script>
+    <script src="js/i18n.js?v=1d85c2de"></script>
                 <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
-    <script src="script.js?v=b7a7d3c1"></script>
+    <script src="script.js?v=46172c11"></script>
 </body>
 </html>

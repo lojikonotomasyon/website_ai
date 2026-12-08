@@ -162,9 +162,11 @@ lojikon-website/
 3. Website hazır!
 
 ### Yerel Geliştirme
+İç linkler uzantısız (`sorter.html` değil `sorter`), Cloudflare bu adresleri sunucu tarafında `.html` dosyasına eşliyor. Bu yüzden `index.html` dosyasını doğrudan çift tıklayarak açmak (`file://`) linklerin çalışması için yeterli değil:
 1. Dosyaları bilgisayarınıza indirin
-2. `index.html` dosyasını tarayıcıda açın
-3. Live Server kullanarak geliştirme yapabilirsiniz
+2. Klasörde bir yerel sunucu başlatın: `python3 -m http.server 8000`
+3. Tarayıcıda `http://localhost:8000/` adresini açın — ana sayfa ve `#` ile başlayan linkler (örn. `#solutions`) burada doğru çalışır
+4. Uzantısız sayfa linklerinin (`/sorter` gibi) Cloudflare'deki gibi tam doğru çalıştığını görmek için `wrangler pages dev .` kullanın (Cloudflare'in kendi yerel önizleme aracı, `_redirects`/`_headers` ve uzantısız adresleri production ile birebir aynı şekilde işler)
 
 ## 🔧 Özelleştirme
 

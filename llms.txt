@@ -12,7 +12,8 @@
 
 ## Solutions
 
-- [Sorter systems](https://lojikon.com/sorter): in-house developed sorter with up to 30,000 items per hour and a very high number of chutes in a compact footprint; cross belt (9,000–16,000 items/hour), shoe (12,000–16,000), narrow belt (5,000) and tilt tray (3,500) sorters. Accuracy 99.9%+.
+- [Sorter systems](https://lojikon.com/sorter): in-house developed Magic Sorter (model ON-01-S30) with up to 30,000 items per hour and a very high number of chutes in a compact footprint; cross belt (9,000–16,000 items/hour), shoe (12,000–16,000), narrow belt (5,000) and tilt tray (3,500) sorters. Accuracy 99.9%+.
+  - [Magic Sorter](https://lojikon.com/magic-sorter): in-house model ON-01-S30, up to 30,000 items/hour, hundreds of chutes per 15 m, 99.9%+ accuracy, handles items of varying sizes up to 50 kg; currently in production.
   - [Cross Belt Sorter](https://lojikon.com/cross-belt-sorter): 9,000–16,000 items/hour, 99.9%+ accuracy, 1.5 m/s; polybagged apparel, boxes, envelopes, books, cosmetics.
   - [Shoe Sorter](https://lojikon.com/shoe-sorter): 12,000–16,000 items/hour, 99.5%+ accuracy, 4 m/s; cartons, totes, boxes of different sizes.
   - [Narrow Belt Sorter](https://lojikon.com/narrow-belt-sorter): 5,000 items/hour, 99.7%+ accuracy, 2.5 m/s; cartons, boxes, flat-bottomed totes.

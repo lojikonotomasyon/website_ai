@@ -47,4 +47,7 @@ coverage/
 
 # Temporary folders
 tmp/
-temp/ 
+temp/
+
+# Cloudflare Wrangler local dev cache
+.wrangler/ 
